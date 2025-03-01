@@ -9,3 +9,9 @@
 3.docker pull hello-world
     
 ![Screenshot 2025-03-01 111808](https://github.com/user-attachments/assets/9a50eb71-f892-4a4c-8bd3-8010a19d2a21)
+
+4.docker rmi nginx
+      
+![Screenshot 2025-03-01 112426](https://github.com/user-attachments/assets/dbed6e50-8da9-4cbe-b80b-15539d4b6892)
+
+
