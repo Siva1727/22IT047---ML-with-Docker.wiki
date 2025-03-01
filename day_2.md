@@ -18,20 +18,30 @@
      
 ![image](https://github.com/user-attachments/assets/7c6cc995-1a86-4b5e-8cfc-08d16a25b086)
 
-6.docker container ls   &     docker ps -a
+6.docker container ls   &     docker ps -a :
+
 ![image](https://github.com/user-attachments/assets/a338e724-0373-45d5-8789-d9f94b8235f3)
 
-7. docker rm container id:
+7. docker rm container id: 
+
 ![image](https://github.com/user-attachments/assets/d6bac320-0d09-4b0d-95e6-faf2fd5b597e)
  
-8.DOCKER PULL docker/getting-started
+8.DOCKER PULL docker/getting-started :
+
 ![Screenshot 2025-03-01 120842](https://github.com/user-attachments/assets/334ceb57-21c0-49f5-8016-066e130f1dc4)
 
 9.docker image ls:
+
 ![Screenshot 2025-03-01 120909](https://github.com/user-attachments/assets/912bcbdc-817b-4f98-9264-67579812ac4b)
 
 10.docker run -d docker/getting-started  & docker ps -a :
+
 ![image](https://github.com/user-attachments/assets/a14d9b23-dd6c-41e6-9f25-2c97c61aeaea)
+
+11 docker run -d -p 47:80 docker/getting-started 
+    
+
+
 
 
 
