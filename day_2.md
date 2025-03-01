@@ -14,4 +14,8 @@
       
 ![Screenshot 2025-03-01 112426](https://github.com/user-attachments/assets/dbed6e50-8da9-4cbe-b80b-15539d4b6892)
 
+5.docker run image name
+     
+![image](https://github.com/user-attachments/assets/7c6cc995-1a86-4b5e-8cfc-08d16a25b086)
+
 
