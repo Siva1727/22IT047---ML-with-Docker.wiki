@@ -24,5 +24,14 @@
 7. docker rm container id:
 ![image](https://github.com/user-attachments/assets/d6bac320-0d09-4b0d-95e6-faf2fd5b597e)
  
+8.DOCKER PULL docker/getting-started
+![Screenshot 2025-03-01 120842](https://github.com/user-attachments/assets/334ceb57-21c0-49f5-8016-066e130f1dc4)
+
+9.docker image ls:
+![Screenshot 2025-03-01 120909](https://github.com/user-attachments/assets/912bcbdc-817b-4f98-9264-67579812ac4b)
+
+10.docker run -d docker/getting-started  & docker ps -a :
+![image](https://github.com/user-attachments/assets/a14d9b23-dd6c-41e6-9f25-2c97c61aeaea)
+
 
 
