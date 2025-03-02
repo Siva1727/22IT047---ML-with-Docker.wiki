@@ -5,3 +5,11 @@
 2. convert the py code to docker img by using the cmd: 
     `D:\python>docker build -t sivachidhambaram27/22it047-docker .`
 ![image](https://github.com/user-attachments/assets/3b68366c-da52-427b-a065-19f98a1594c6)
+
+3. push docker img ti docker hub :
+
+![image](https://github.com/user-attachments/assets/e866b259-6bd6-471f-ba6f-1d82ad61ac7e)
+
+4. The img is pushed in docker hub :
+    
+![image](https://github.com/user-attachments/assets/9562a6db-1db3-4a8f-8f32-d9040eb8444a)
