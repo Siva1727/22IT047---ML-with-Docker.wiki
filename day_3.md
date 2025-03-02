@@ -13,3 +13,10 @@
 4. The img is pushed in docker hub :
     
 ![image](https://github.com/user-attachments/assets/9562a6db-1db3-4a8f-8f32-d9040eb8444a)
+
+5.create compose.yaml file to run multi container:
+![image](https://github.com/user-attachments/assets/26fc3e54-b527-46fb-86a3-f6a3c78df38b)
+
+6.use below cmd to run :
+![image](https://github.com/user-attachments/assets/5c7101de-96a3-4e5e-bd03-614dc97fa690)
+
