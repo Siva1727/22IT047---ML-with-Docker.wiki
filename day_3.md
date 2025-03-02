@@ -20,3 +20,7 @@
 6.use below cmd to run :
 ![image](https://github.com/user-attachments/assets/5c7101de-96a3-4e5e-bd03-614dc97fa690)
 
+All containers are running in docker app:
+![image](https://github.com/user-attachments/assets/ec42075c-58f9-42d1-b1e9-45cd2d70cb24)
+
+
