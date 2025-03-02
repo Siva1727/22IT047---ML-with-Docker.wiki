@@ -6,7 +6,7 @@
     `D:\python>docker build -t sivachidhambaram27/22it047-docker .`
 ![image](https://github.com/user-attachments/assets/3b68366c-da52-427b-a065-19f98a1594c6)
 
-3. push docker img ti docker hub :
+3. push docker img into docker hub :
 
 ![image](https://github.com/user-attachments/assets/e866b259-6bd6-471f-ba6f-1d82ad61ac7e)
 
