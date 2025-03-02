@@ -45,6 +45,15 @@
 12.logout and login :
 ![image](https://github.com/user-attachments/assets/a5d15a5c-2c18-4afe-a866-6dd1f8416174)
 
+13. created a file. simple backend flask code :
+    
+![image](https://github.com/user-attachments/assets/b1e1eb71-237f-40c6-9fd6-ff750110bafa)
+
+14. Out put :
+     
+![image](https://github.com/user-attachments/assets/d4324c56-58f1-46c4-97f5-c88c474ca364)
+
+
 
     
 
