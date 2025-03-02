@@ -1,4 +1,4 @@
-1. create a docker file :
+1. create a docker file to convert the py code to image :
  
 ![image](https://github.com/user-attachments/assets/b7411ce1-8db9-4b15-ad51-b460f772dec2)
 
